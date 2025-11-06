@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 13
+names: ['Blood', 'Finger-print', 'Glass', 'Hammer', 'Handgun', 'Human-body', 'Human-hair', 'Human-hand', 'Knife', 'Rope', 'Shoe-print', 'Shotgun', 'Victim']
+
+roboflow:
+  workspace: crimesceneobjectsdetection
+  project: crime-scene-oma5u
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/crimesceneobjectsdetection/crime-scene-oma5u/dataset/7
